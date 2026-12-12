@@ -30,5 +30,3 @@ dotnet test --settings playwright.runsettings --filter "TestCategory=Unit|TestCa
 - TC010 et TC011 sont explicites. Les libellés des pages après report et des boîtes de dialogue restent à confirmer dans CRONUS. TC011 crée une autre commande avec expédition et facture. Après une tentative de report, contrôler les documents même si le test échoue. Aucune annulation automatique.
 - Les modifications nécessitent une URL explicite https://businesscentral.dynamics.com/TENANT_GUID/Production avec le véritable GUID, D365_ALLOW_MUTATION=true et la société de démonstration dédiée. Le report exige aussi D365_ALLOW_POSTING=true. L’exemple désactive ces deux options. Les variables PowerShell priment sur .env. Pour tester le nettoyage, commencer par le filtre Name=TC003_Create_Customer.
 - Verification.txt distingue les tests locaux des scénarios simplement découverts par NUnit. Les vérifications dans Chrome se sont limitées à des consultations. Aucun lancement de la suite connectée sur le poste Windows.
-
-[Guide de vérification de facture](CORRECTIF.md)

@@ -43,6 +43,13 @@ Sans fichier existant, copier .env.example vers .env puis compléter les identif
 
 [Playwright vs Selenium sur Dynamics 365 Business Central](docs/Comparison.md)
 
+## 🎬 Démonstrations vidéo
+
+Découvrez les 14 scénarios de tests automatisés exécutés avec
+Playwright dans Microsoft Dynamics 365 Business Central.
+
+[▶ Consulter les vidéos d'exécution des tests Playwright](Playwright/Videos/)
+
 ## Comparer les deux suites
 
 Depuis Selenium, donner aux deux projets la même configuration privée. Le script vérifie que les deux fichiers sont identiques. Des variables d’environnement seules conviennent aussi si les deux fichiers sont absents.

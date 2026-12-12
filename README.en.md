@@ -43,6 +43,13 @@ For a new setup, copy `.env.example` to `.env` and enter credentials locally. Po
 
 [Playwright vs Selenium on Dynamics 365 Business Central](docs/Comparison.en.md)
 
+## 🎬 Video Demonstrations
+
+Explore 14 automated test scenarios executed with
+Playwright in Microsoft Dynamics 365 Business Central.
+
+[▶ Watch Playwright test execution videos](Playwright/Videos/)
+
 ## Comparing the suites
 
 Use the same private configuration in both folders. The script verifies that both files are identical. You can also use environment variables alone if neither folder contains a .env file. Run these commands from Selenium.

@@ -30,5 +30,3 @@ dotnet test --settings playwright.runsettings --filter "TestCategory=Unit|TestCa
 - TC010 and TC011 require explicit selection. Verify posting prompts and page labels in your CRONUS profile. TC011 creates a separate order and posts both shipment and invoice. Check posted documents even if the test fails. No automatic reversal occurs.
 - Writes require `https://businesscentral.dynamics.com/TENANT_GUID/Production` with the actual tenant GUID, D365_ALLOW_MUTATION=true and the dedicated demo company. Posting also requires D365_ALLOW_POSTING=true. The example disables both flags. PowerShell variables override .env. Start cleanup checks with Name=TC003_Create_Customer.
 - Verification.txt records local checks. Test discovery alone does not establish a connected pass. The historical browser inspection was read-only. The connected Windows suite was not run as part of that check.
-
-[Invoice verification guide](CORRECTIF.en.md)
