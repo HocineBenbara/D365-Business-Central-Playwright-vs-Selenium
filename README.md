@@ -39,6 +39,10 @@ dotnet test --settings selenium.runsettings --filter "Name=TC001_Login"
 
 Sans fichier existant, copier .env.example vers .env puis compléter les identifiants localement. Les variables PowerShell ont priorité. Laisser la fenêtre Chrome ouverte si Microsoft demande une confirmation interactive. Ne pas partager les enregistrements bruts des connexions.
 
+## Rapport comparatif
+
+[Playwright vs Selenium sur Dynamics 365 Business Central](docs/Comparison.md)
+
 ## Comparer les deux suites
 
 Depuis Selenium, donner aux deux projets la même configuration privée. Le script vérifie que les deux fichiers sont identiques. Des variables d’environnement seules conviennent aussi si les deux fichiers sont absents.

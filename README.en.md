@@ -39,6 +39,10 @@ dotnet test --settings selenium.runsettings --filter "Name=TC001_Login"
 
 For a new setup, copy `.env.example` to `.env` and enter credentials locally. PowerShell environment variables take precedence. Keep Chrome open if Microsoft requests interactive confirmation. Review recordings for personal information before sharing.
 
+## Comparative Report
+
+[Playwright vs Selenium on Dynamics 365 Business Central](docs/Comparison.en.md)
+
 ## Comparing the suites
 
 Use the same private configuration in both folders. The script verifies that both files are identical. You can also use environment variables alone if neither folder contains a .env file. Run these commands from Selenium.
