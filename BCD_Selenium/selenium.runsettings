@@ -1,0 +1,11 @@
+<RunSettings>
+  <RunConfiguration>
+    <MaxCpuCount>1</MaxCpuCount>
+    <ResultsDirectory>./Test_Results/Reports</ResultsDirectory>
+  </RunConfiguration>
+  <NUnit><NumberOfTestWorkers>1</NumberOfTestWorkers></NUnit>
+  <TestRunParameters>
+    <Parameter name="SlowMo" value="500"/>
+    <Parameter name="Headless" value="false"/>
+  </TestRunParameters>
+</RunSettings>

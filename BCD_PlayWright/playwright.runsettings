@@ -1,0 +1,16 @@
+<RunSettings>
+  <RunConfiguration>
+    <MaxCpuCount>1</MaxCpuCount>
+    <ResultsDirectory>./Test_Results/Reports</ResultsDirectory>
+  </RunConfiguration>
+  <NUnit><NumberOfTestWorkers>1</NumberOfTestWorkers></NUnit>
+  <Playwright>
+    <BrowserName>chromium</BrowserName>
+    <LaunchOptions>
+      <Headless>false</Headless>
+      <SlowMo>500</SlowMo>
+      <Timeout>60000</Timeout>
+    </LaunchOptions>
+    <ExpectTimeout>15000</ExpectTimeout>
+  </Playwright>
+</RunSettings>

@@ -1,0 +1,8 @@
+.env
+.auth/
+Test_Results/
+TestResults/
+bin/
+obj/
+.vs/
+*.user

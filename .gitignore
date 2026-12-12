@@ -1,0 +1,15 @@
+.env
+.auth/
+Test_Results/
+TestResults/
+bin/
+obj/
+.vs/
+*.user
+
+**/.env
+**/Test_Results/
+**/.auth/
+*.trx
+*.mp4
+*.webm
