@@ -13,3 +13,8 @@ obj/
 *.trx
 *.mp4
 *.webm
+
+# Include Playwright demonstration videos
+!PlayWright/Videos/
+!PlayWright/Videos/**/*.mp4
+!PlayWright/Videos/**/*.webm
